@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "DuoDuo Pass";
+"NSFaceIDUsageDescription" = "Vérifie l'identité du parent afin d'empêcher les enfants de consulter ou modifier les codes d'accès.";

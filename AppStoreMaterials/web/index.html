@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DuoDuo Pass / 多多密码管理器 — Privacy Policy & Support</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #2563eb;
+      --green: #15803d;
+      --green-bg: #dcfce7;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --green: #4ade80;
+        --green-bg: rgba(34, 197, 94, 0.14);
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 64px; }
+    .topbar {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
+      margin-bottom: 22px;
+    }
+    .brand { font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 8px; }
+    .badge {
+      display: inline-block; padding: 3px 10px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; background: var(--green-bg); color: var(--green);
+    }
+    .lang-bar { display: flex; flex-wrap: wrap; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px; margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    p { margin: 0 0 10px; color: var(--muted); }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav-links { display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 9px 16px; border-radius: 10px; font-weight: 600; font-size: 14px;
+      background: var(--accent); color: #fff;
+    }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🔐 <span id="brand-name">DuoDuo Pass</span> <span class="badge" id="badge-text">100% Local</span></div>
+      <div class="lang-bar">
+        <button class="lang-btn" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="zh">简体中文</button>
+        <button class="lang-btn" data-lang="fr">Français</button>
+        <button class="lang-btn" data-lang="ja">日本語</button>
+        <button class="lang-btn" data-lang="ko">한국어</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h1 id="hero-title"></h1>
+      <p id="hero-sub"></p>
+      <div class="nav-links">
+        <a class="btn" href="#privacy" id="btn-privacy"></a>
+        <a class="btn secondary" href="#support" id="btn-support"></a>
+      </div>
+    </div>
+
+    <div class="card" id="privacy">
+      <h2 id="p-title"></h2>
+      <p id="p-updated"></p>
+      <ul id="p-list"></ul>
+    </div>
+
+    <div class="card" id="support">
+      <h2 id="s-title"></h2>
+      <p id="s-intro"></p>
+      <ul id="s-faq"></ul>
+      <p style="margin-top:14px;"><strong id="s-contact-label"></strong> <a href="mailto:328087666@qq.com">328087666@qq.com</a></p>
+    </div>
+
+    <footer id="footer-copy">© 2026 DuoDuo Pass / 多多密码管理器. Zero Servers · Zero Tracking.</footer>
+  </div>
+
+  <script>
+    const COPY = {
+      en: {
+        brand: "DuoDuo Pass",
+        badge: "100% Local · Zero Servers",
+        heroTitle: "DuoDuo Pass — Privacy Policy & Support",
+        heroSub: "A 100% offline iOS & iPadOS utility for safe family passcode rotation and split-storage account passwords. Zero developer servers, zero tracking, zero email passwords required.",
+        btnPrivacy: "Privacy Policy",
+        btnSupport: "Support & FAQ",
+        pTitle: "Privacy Policy",
+        pUpdated: "Effective Date: December 30, 2026",
+        pItems: [
+          "Zero Data Collection: DuoDuo Pass does not collect, store, track, sell, or transmit any personal data to developer servers or third parties.",
+          "Zero Network Activity & Zero Third-Party SDKs: The app makes zero network requests and contains zero analytics, advertising, or crash-reporting SDKs. Verify anytime via Airplane Mode or iOS Settings → Privacy & Security → App Privacy Report (0 network domains).",
+          "Local Keychain Storage: Device passcodes and your 6-digit App PIN are encrypted exclusively on-device using Apple Keychain (kSecAttrAccessibleWhenUnlockedThisDeviceOnly).",
+          "Split-Storage Account Protection: For All-Platform Accounts, backup emails include ONLY Record ID, Platform Name, and Password (never your login username). Immediately after sending, the password is permanently deleted from local Keychain.",
+          "Native iCloud Mail Sending: The app never asks for your email password. It invokes Apple's built-in Mail composer only when you confirm.",
+          "Minimal Permissions: Only Face ID / Touch ID (local authentication) and Local Notifications (offline rotation reminders) are used. No Camera, Photos, Location, Contacts, or Tracking access."
+        ],
+        sTitle: "Technical Support & FAQ",
+        sIntro: "Need help setting up iCloud Mail, rotating a device passcode, or recovering a password from your inbox?",
+        sFaq: [
+          "How do I enable free iCloud Mail? Open iOS Settings → Apple Account (top) → iCloud → iCloud Mail → turn on 'Use on this iPhone'.",
+          "Where are my backed-up passcodes? Search your device name (or Record ID like PW-XXXXXX) in the recipient inbox you configured.",
+          "Can I test offline? Yes—turn on Airplane Mode; every local feature works normally without internet.",
+          "What if I forget my 6-digit App PIN? Because zero data is stored on any server, reinstalling the app resets local storage while previously emailed backups remain safe in your inbox."
+        ],
+        sContact: "Support & Privacy Contact:"
+      },
+      zh: {
+        brand: "多多密码管理器",
+        badge: "100% 纯本地 · 零联网",
+        heroTitle: "多多密码管理器 — 隐私政策与技术支持",
+        heroSub: "专为家长打造的 100% 纯本地离线锁屏密码与全平台两地分离密码管理工具。零服务器、零联网、绝不索要任何邮箱密码。",
+        btnPrivacy: "查看隐私政策",
+        btnSupport: "技术支持与常见问题",
+        pTitle: "隐私政策",
+        pUpdated: "生效日期：2026 年 12 月 30 日",
+        pItems: [
+          "零数据收集：多多密码管理器不设任何开发者服务器，不收集、不上传、不追踪也不向任何第三方共享您的任何个人数据。",
+          "零联网与零第三方 SDK：主程序 0 行网络请求、0 个第三方统计/广告/崩溃 SDK。您可随时开启「飞行模式」测试，或在 iPhone「设置 → 隐私与安全性 → App 隐私报告」中核验网络域名 = 0。",
+          "本机钥匙串加密：设备锁屏密码与 6 位应用密码仅通过苹果系统钥匙串（WhenUnlockedThisDeviceOnly）加密保存在当前设备中。",
+          "全平台两地分离防泄露：邮件仅包含记录 ID、平台名称与密码（绝不含登录账号）；邮件发出后，本机钥匙串中的密码会立即永久删除，只保留记录 ID 与脱敏账号。",
+          "原生 iCloud 发信机制：本应用不索要任何邮箱密码，仅在您手动确认后调起苹果系统原生邮件界面发送至您指定的 1～2 个收件邮箱。",
+          "最小化系统权限：仅按需申请面容/触控 ID（本地身份核验）与本地通知（离线换密提醒），不申请相机、相册、定位、通讯录或追踪权限。"
+        ],
+        sTitle: "技术支持与常见问题",
+        sIntro: "如在使用过程中遇到任何问题，可参考以下说明或直接通过邮件联系我们：",
+        sFaq: [
+          "如何开启免费 iCloud 邮箱？前往 iPhone「设置 → 顶部 Apple 账户 → iCloud → iCloud 邮件 → 开启在此 iPhone 上使用」。",
+          "如何找回已备份密码？在您设置的收件邮箱中搜索设备名（锁屏密码）或记录 ID 如 PW-XXXXXX（全平台账号），查看最新一封邮件即可。",
+          "如何确认真的不联网？开启飞行模式后解锁、生成密码、登记账号与本地提醒均可正常使用。",
+          "忘记 6 位应用密码怎么办？因零服务器无云端副本，可卸载重装应用；此前发至您邮箱的密码备份邮件不受影响。"
+        ],
+        sContact: "技术支持与隐私联系邮箱："
+      },
+      fr: {
+        brand: "DuoDuo Pass",
+        badge: "100 % Local · Zéro Serveur",
+        heroTitle: "DuoDuo Pass — Confidentialité et Assistance",
+        heroSub: "Utilitaire iOS/iPadOS 100 % hors ligne pour renouveler les codes d'accès familiaux et sécuriser vos comptes par stockage séparé. Aucun serveur, aucun suivi.",
+        btnPrivacy: "Politique de confidentialité",
+        btnSupport: "Assistance et FAQ",
+        pTitle: "Politique de confidentialité",
+        pUpdated: "Date d'entrée en vigueur : 30 décembre 2026",
+        pItems: [
+          "Zéro collecte de données : DuoDuo Pass ne collecte, ne stocke sur aucun serveur et ne partage aucune donnée personnelle.",
+          "Zéro réseau et zéro SDK tiers : 0 requête réseau, 0 SDK d'analyse ou publicitaire. Vérifiable en Mode Avion ou dans Réglages → Confidentialité → Rapport de confidentialité des apps.",
+          "Chiffrement local Trousseau Apple : Vos codes et le PIN à 6 chiffres restent chiffrés sur cet appareil uniquement (WhenUnlockedThisDeviceOnly).",
+          "Stockage séparé : Pour les comptes, l'e-mail contient uniquement ID, plateforme et mot de passe (jamais l'identifiant). Après envoi, le mot de passe local est supprimé définitivement.",
+          "Envoi via Mail iCloud natif : L'app ne demande jamais votre mot de passe e-mail et ouvre Apple Mail uniquement après votre confirmation.",
+          "Permissions minimales : Uniquement Face ID / Touch ID (local) et notifications locales. Aucun accès Caméra, Photos, Position ou Contacts."
+        ],
+        sTitle: "Assistance technique et FAQ",
+        sIntro: "Besoin d'aide pour activer Mail iCloud ou retrouver un code sauvegardé ?",
+        sFaq: [
+          "Activer Mail iCloud gratuit : Réglages → Compte Apple (en haut) → iCloud → Mail iCloud → activer « Utiliser sur cet iPhone ».",
+          "Retrouver un code : Recherchez le nom de l'appareil ou l'ID (PW-XXXXXX) dans votre boîte de réception.",
+          "Fonctionne hors ligne ? Oui, toutes les fonctions locales marchent en Mode Avion."
+        ],
+        sContact: "Contact assistance et confidentialité :"
+      },
+      ja: {
+        brand: "DuoDuo Pass",
+        badge: "100%ローカル・通信ゼロ",
+        heroTitle: "DuoDuo Pass — プライバシーポリシー・サポート",
+        heroSub: "ご家族のiPhone/iPadパスコード定期変更と分離保管アカウント管理のための100%オフラインツール。開発者サーバーなし・通信ゼロ・メールパスワード不要。",
+        btnPrivacy: "プライバシーポリシー",
+        btnSupport: "サポート・FAQ",
+        pTitle: "プライバシーポリシー",
+        pUpdated: "発効日：2026年12月30日",
+        pItems: [
+          "データ収集ゼロ：DuoDuo Passは利用者の個人データを一切収集・保存・追跡・外部送信しません。",
+          "通信ゼロ＆外部SDKゼロ：ネットワーク通信0件、解析・広告SDKは0個です。機内モードや「設定 → プライバシーとセキュリティ → Appプライバシーレポート」で通信ドメイン0をご確認いただけます。",
+          "端末キーチェーン暗号化：パスコードと6桁アプリPINはこの端末のAppleキーチェーン（WhenUnlockedThisDeviceOnly）にのみ暗号化保存されます。",
+          "分離保管の安全性：アカウント管理のメールには記録ID・サービス名・パスワードのみ記載（ログインIDは一切記載せず）。送信直後に端末のパスワードは永久削除されます。",
+          "標準iCloudメール送信：メールパスワードの入力は一切不要。確定時のみiOS標準のメール作成画面を開きます。",
+          "最小限の権限：Face ID / Touch ID（ローカル認証）とローカル通知のみ使用し、カメラ・写真・位置情報・連絡先は要求しません。"
+        ],
+        sTitle: "サポート・よくある質問",
+        sIntro: "設定やバックアップ方法でお困りの際は下記をご確認ください。",
+        sFaq: [
+          "無料iCloudメールの有効化：設定 → 最上部のApple Account → iCloud → iCloudメール → 「このiPhoneで使用」をオン。",
+          "バックアップしたパスワードの検索：受信メールボックスでデバイス名または記録ID（PW-XXXXXX）を検索してください。",
+          "オフライン利用：機内モードでもすべてのローカル機能が正常に動作します。"
+        ],
+        sContact: "サポート・プライバシーお問い合わせ："
+      },
+      ko: {
+        brand: "DuoDuo Pass",
+        badge: "100% 로컬 · 서버 없음",
+        heroTitle: "DuoDuo Pass — 개인정보 처리방침 및 고객 지원",
+        heroSub: "가족 기기 잠금 비밀번호 정기 변경과 이중 분리 계정 보관을 위한 100% 오프라인 iOS/iPadOS 도구입니다. 개발자 서버 없음 · 네트워크 통신 없음 · 메일 비밀번호 불필요.",
+        btnPrivacy: "개인정보 처리방침",
+        btnSupport: "고객 지원 및 FAQ",
+        pTitle: "개인정보 처리방침",
+        pUpdated: "시행일: 2026년 12월 30일",
+        pItems: [
+          "데이터 수집 0: DuoDuo Pass는 어떠한 개인정보도 수집, 추적, 판매 또는 외부 서버로 전송하지 않습니다.",
+          "네트워크 통신 0 · 서드파티 SDK 0: 에어플레인 모드 또는 설정 → 개인정보 보호 및 보안 → 앱 개인정보 보호 리포트에서 네트워크 도메인 0을 직접 확인할 수 있습니다.",
+          "로컬 키체인 암호화: 잠금 비밀번호와 6자리 앱 PIN은 현재 기기의 Apple 키체인(WhenUnlockedThisDeviceOnly)에만 암호화 보관됩니다.",
+          "이중 분리 보관: 계정 백업 메일에는 기록 ID·플랫폼·비밀번호만 포함되며 로그인 계정은 절대 포함되지 않습니다. 발송 즉시 기기 내 비밀번호는 영구 삭제됩니다.",
+          "기본 iCloud 메일 발송: 이메일 비밀번호를 요구하지 않으며 사용자가 확인한 경우에만 iOS 기본 메일 작성 창을 엽니다.",
+          "최소 권한 원칙: 로컬 인증용 Face ID / Touch ID와 로컬 알림만 사용하며 카메라·사진·위치·연락처 권한을 요청하지 않습니다."
+        ],
+        sTitle: "기술 지원 및 자주 묻는 질문",
+        sIntro: "사용 중 도움이 필요하시면 아래 안내를 확인하거나 이메일로 문의해 주세요.",
+        sFaq: [
+          "무료 iCloud 메일 켜기: 설정 → 맨 위 Apple 계정 → iCloud → iCloud Mail → '이 iPhone에서 사용' 켜기.",
+          "백업된 비밀번호 찾기: 수신 메일함에서 기기 이름 또는 기록 ID(PW-XXXXXX)를 검색하세요.",
+          "오프라인 사용 가능 여부: 에어플레인 모드에서도 모든 로컬 기능이 정상 작동합니다."
+        ],
+        sContact: "고객 지원 및 개인정보 문의:"
+      }
+    };
+
+    function detectLang() {
+      const q = new URLSearchParams(location.search).get("lang");
+      if (q && COPY[q]) return q;
+      const nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("zh")) return "zh";
+      if (nav.startsWith("fr")) return "fr";
+      if (nav.startsWith("ja")) return "ja";
+      if (nav.startsWith("ko")) return "ko";
+      return "en";
+    }
+
+    function render(lang) {
+      const c = COPY[lang] || COPY.en;
+      document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+      document.getElementById("brand-name").textContent = c.brand;
+      document.getElementById("badge-text").textContent = c.badge;
+      document.getElementById("hero-title").textContent = c.heroTitle;
+      document.getElementById("hero-sub").textContent = c.heroSub;
+      document.getElementById("btn-privacy").textContent = c.btnPrivacy;
+      document.getElementById("btn-support").textContent = c.btnSupport;
+      document.getElementById("p-title").textContent = c.pTitle;
+      document.getElementById("p-updated").textContent = c.pUpdated;
+      document.getElementById("s-title").textContent = c.sTitle;
+      document.getElementById("s-intro").textContent = c.sIntro;
+      document.getElementById("s-contact-label").textContent = c.sContact;
+
+      const pList = document.getElementById("p-list");
+      pList.innerHTML = "";
+      c.pItems.forEach(t => { const li = document.createElement("li"); li.textContent = t; pList.appendChild(li); });
+
+      const sFaq = document.getElementById("s-faq");
+      sFaq.innerHTML = "";
+      c.sFaq.forEach(t => { const li = document.createElement("li"); li.textContent = t; sFaq.appendChild(li); });
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => render(btn.dataset.lang));
+    });
+
+    render(detectLang());
+  </script>
+</body>
+</html>

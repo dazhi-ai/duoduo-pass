@@ -1,0 +1,655 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BBBE09F30A29F829E017B77D /* LockPassManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E53524972F021A715E9C56 /* LockPassManagerApp.swift */; };
+		9D1768D67E1B8BE6005AEB9B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0344FC578BEDC7BBA8404489 /* RootView.swift */; };
+		EEBE7D8E2126E94E797B3A18 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85135AA8740C9C8CE080614D /* MainTabView.swift */; };
+		813A517FA7EB15AF8109A5A6 /* PasscodePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB95ED520021369E5687D6A /* PasscodePolicy.swift */; };
+		BCDA3BA173499C152F0D4075 /* ManagedDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = B981398A09493360722A7B2C /* ManagedDevice.swift */; };
+		B3368C7F7AE13B4B28CE7B42 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B36C45E893D3A7278C5B1F /* AppPreferences.swift */; };
+		11212DAC9C18D39B2E8EF6FD /* AccountRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE01D2DE33212598F04F4ECB /* AccountRecord.swift */; };
+		AE385EBC93720E935EBC8D5A /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1F51B249A1D98B0DE2FD25 /* KeychainStore.swift */; };
+		A7E85CE7C8546A57DE9317CC /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2924E0BEE7C3C8DF3A11B3 /* L10n.swift */; };
+		5AD55323E3D10BB067B316A5 /* LocalVaultStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CE4521C14A397FE6F571DB7 /* LocalVaultStorage.swift */; };
+		4A18CFA7F5C5A0837DD50764 /* PasscodeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 082270187F958850F5786EAC /* PasscodeGenerator.swift */; };
+		93D1877B374133BC14AF11A1 /* MailBackupFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8485D67C636495FC7C768A /* MailBackupFormatter.swift */; };
+		6A6204C41AE3877C9275A955 /* AppLockManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A66AC2ADF0B723503059DE7 /* AppLockManager.swift */; };
+		08E4F42B1F5C8E4B6A2296E3 /* ClipboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E742331A8F75B969DF08E6 /* ClipboardService.swift */; };
+		C835445E6865EADE012BEC66 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886C6A421365FC1B6E6C9BAC /* ReminderService.swift */; };
+		29C13CA03C48F4C5AA6D054E /* VaultViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E5550AD62D69C99F72F4E7 /* VaultViewModel.swift */; };
+		79906F0CC78B32EE373F7021 /* PrivacyBlurOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D45A25AADFBB44512AB7E80 /* PrivacyBlurOverlay.swift */; };
+		E555823A1BE60F2A6AF8D232 /* MasterPinSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF05C690DF292EB5E18F8B4 /* MasterPinSetupView.swift */; };
+		E2C1B150E8293B0C225D1051 /* AppLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 067850E4A88CBE0774DF146B /* AppLockView.swift */; };
+		184D8516491BC315710691AE /* MailComposeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B9C48550F71D5429E00E57D /* MailComposeView.swift */; };
+		019DC9DF07100C2B7691BDC3 /* MailBindingSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70DBADA3B99C57D1A1D9949F /* MailBindingSetupSheet.swift */; };
+		B4880E7228FAA355257470F1 /* ICloudMailGuideDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2377ABF2172DEA38D5C92A10 /* ICloudMailGuideDiagramView.swift */; };
+		05E6C7C837F2A839D43DB756 /* UserGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2515F3FFA77776D3CBD29C1 /* UserGuideView.swift */; };
+		89A18AC81FE31C08E75F602B /* LocalSecurityProofView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28A6EF573E76B1906589D7B5 /* LocalSecurityProofView.swift */; };
+		EA52769C3EF701B157707914 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05FBF7E224635D364A9F1C86 /* PrivacyPolicyView.swift */; };
+		768FDA01848220812AC7A073 /* AccountEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35A03E9442E27015FC3B041 /* AccountEditorSheet.swift */; };
+		2A57AD51E9BC655F7C67631A /* AccountVaultSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D5E8A0A4531C6C92FE4EBD /* AccountVaultSectionView.swift */; };
+		8BB3FC1CF1A7AB638D363712 /* PasscodeRotationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50A0904E36812895F7A480B0 /* PasscodeRotationSheet.swift */; };
+		ED896FF3B19C7B03EC389CBF /* DeviceEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059702A7E831425D717738A2 /* DeviceEditorSheet.swift */; };
+		AEC7E79273D0B6C472ED853A /* DeviceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648DF909D37C119D55AF4E95 /* DeviceDetailView.swift */; };
+		89AC8D05779DF50958AAB17C /* DeviceListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3BA124E4CF301E9E3D828B5 /* DeviceListView.swift */; };
+		A1CC7E6ADB5DDBA1C57E80B9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1B3DCAADA1EB13CAB3AB54 /* SettingsView.swift */; };
+		B39A421688198DD7C08F2AAA /* PasscodeGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43C671101CB8213F2573756A /* PasscodeGeneratorTests.swift */; };
+		D65FD3E54585E178D06D9DF7 /* VaultRotationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AB40587C82009AF253B87DE /* VaultRotationTests.swift */; };
+		D09E324D4807AEE52A544878 /* AppLockManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D985DAF211307931A1A032 /* AppLockManagerTests.swift */; };
+		E3AA70BA8125796845FF7106 /* MailBackupFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55E666922D7223E1A7B73655 /* MailBackupFormatterTests.swift */; };
+		461476D198815E2387919B03 /* AccountSplitVaultTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9263534C4F603059D331CCF8 /* AccountSplitVaultTests.swift */; };
+		1C3C5BA53F86452FF9C8DC3B /* LocalizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35B5732F2F4D6C111C7E8385 /* LocalizationTests.swift */; };
+		73A672A337BA7E90234F0116 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4E90E4DA697758F927DBA1D0 /* Assets.xcassets */; };
+		6FEBBCBD48D389372D24ED43 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F4BB422997C67327AD6A6C94 /* PrivacyInfo.xcprivacy */; };
+		CEE7DD3A8E959C649F2D1658 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = B0C8CF8B6019FBD51933391B /* Localizable.strings */; };
+		E1C73C6D6CACED1444E024AA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1216E6163585EF0FCDC2FB46 /* InfoPlist.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		47BD8EEF470CA521194C3011 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CB71B272C04FD22A54C3DFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A67DFB43325A93ADF3F25290;
+			remoteInfo = LockPassManager;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		11E53524972F021A715E9C56 /* LockPassManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LockPassManagerApp.swift"; sourceTree = "<group>"; };
+		0344FC578BEDC7BBA8404489 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>"; };
+		85135AA8740C9C8CE080614D /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTabView.swift"; sourceTree = "<group>"; };
+		9DB95ED520021369E5687D6A /* PasscodePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PasscodePolicy.swift"; sourceTree = "<group>"; };
+		B981398A09493360722A7B2C /* ManagedDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ManagedDevice.swift"; sourceTree = "<group>"; };
+		82B36C45E893D3A7278C5B1F /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppPreferences.swift"; sourceTree = "<group>"; };
+		DE01D2DE33212598F04F4ECB /* AccountRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AccountRecord.swift"; sourceTree = "<group>"; };
+		6B1F51B249A1D98B0DE2FD25 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainStore.swift"; sourceTree = "<group>"; };
+		2E2924E0BEE7C3C8DF3A11B3 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "L10n.swift"; sourceTree = "<group>"; };
+		3CE4521C14A397FE6F571DB7 /* LocalVaultStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalVaultStorage.swift"; sourceTree = "<group>"; };
+		082270187F958850F5786EAC /* PasscodeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PasscodeGenerator.swift"; sourceTree = "<group>"; };
+		9C8485D67C636495FC7C768A /* MailBackupFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MailBackupFormatter.swift"; sourceTree = "<group>"; };
+		8A66AC2ADF0B723503059DE7 /* AppLockManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppLockManager.swift"; sourceTree = "<group>"; };
+		54E742331A8F75B969DF08E6 /* ClipboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClipboardService.swift"; sourceTree = "<group>"; };
+		886C6A421365FC1B6E6C9BAC /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReminderService.swift"; sourceTree = "<group>"; };
+		84E5550AD62D69C99F72F4E7 /* VaultViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VaultViewModel.swift"; sourceTree = "<group>"; };
+		6D45A25AADFBB44512AB7E80 /* PrivacyBlurOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PrivacyBlurOverlay.swift"; sourceTree = "<group>"; };
+		8FF05C690DF292EB5E18F8B4 /* MasterPinSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MasterPinSetupView.swift"; sourceTree = "<group>"; };
+		067850E4A88CBE0774DF146B /* AppLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppLockView.swift"; sourceTree = "<group>"; };
+		8B9C48550F71D5429E00E57D /* MailComposeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MailComposeView.swift"; sourceTree = "<group>"; };
+		70DBADA3B99C57D1A1D9949F /* MailBindingSetupSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MailBindingSetupSheet.swift"; sourceTree = "<group>"; };
+		2377ABF2172DEA38D5C92A10 /* ICloudMailGuideDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ICloudMailGuideDiagramView.swift"; sourceTree = "<group>"; };
+		F2515F3FFA77776D3CBD29C1 /* UserGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserGuideView.swift"; sourceTree = "<group>"; };
+		28A6EF573E76B1906589D7B5 /* LocalSecurityProofView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalSecurityProofView.swift"; sourceTree = "<group>"; };
+		05FBF7E224635D364A9F1C86 /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PrivacyPolicyView.swift"; sourceTree = "<group>"; };
+		F35A03E9442E27015FC3B041 /* AccountEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AccountEditorSheet.swift"; sourceTree = "<group>"; };
+		85D5E8A0A4531C6C92FE4EBD /* AccountVaultSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AccountVaultSectionView.swift"; sourceTree = "<group>"; };
+		50A0904E36812895F7A480B0 /* PasscodeRotationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PasscodeRotationSheet.swift"; sourceTree = "<group>"; };
+		059702A7E831425D717738A2 /* DeviceEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceEditorSheet.swift"; sourceTree = "<group>"; };
+		648DF909D37C119D55AF4E95 /* DeviceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceDetailView.swift"; sourceTree = "<group>"; };
+		F3BA124E4CF301E9E3D828B5 /* DeviceListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceListView.swift"; sourceTree = "<group>"; };
+		2E1B3DCAADA1EB13CAB3AB54 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		43C671101CB8213F2573756A /* PasscodeGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PasscodeGeneratorTests.swift"; sourceTree = "<group>"; };
+		6AB40587C82009AF253B87DE /* VaultRotationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VaultRotationTests.swift"; sourceTree = "<group>"; };
+		94D985DAF211307931A1A032 /* AppLockManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppLockManagerTests.swift"; sourceTree = "<group>"; };
+		55E666922D7223E1A7B73655 /* MailBackupFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MailBackupFormatterTests.swift"; sourceTree = "<group>"; };
+		9263534C4F603059D331CCF8 /* AccountSplitVaultTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AccountSplitVaultTests.swift"; sourceTree = "<group>"; };
+		35B5732F2F4D6C111C7E8385 /* LocalizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalizationTests.swift"; sourceTree = "<group>"; };
+		4E90E4DA697758F927DBA1D0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B3A2D02BE63A2D56895101A8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F4BB422997C67327AD6A6C94 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		4451A0006278AF211E1B0969 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en"; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		33618C0625052B08CE61F143 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		4E6AB2A15246F73E33E47CFB /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "fr"; path = "fr.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		02B3719EFC04ED7E6294C2F1 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ko"; path = "ko.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		8D3BBA6B69B607591AF558AC /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ja"; path = "ja.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		2C422505AA81ECA023A6A11D /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en"; path = "en.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		FF6982A81DC5C49314C48698 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		73EA9CF286DF135201C8A4ED /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "fr"; path = "fr.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		35C94066010C4A6F57FF4026 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ko"; path = "ko.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		D7235339AA8F8926299C5EB5 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ja"; path = "ja.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		B73495B87598CA1471EF1D8D /* LockPassManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LockPassManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B1CE4B0DEC5E723EEB80723 /* LockPassManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LockPassManagerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EFAB1ECC0D092E20FE51FCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54AB89D79F92BD2966E41BD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DE8ED39F3D8B282909FF750 /* Lock */ = {
+			isa = PBXGroup;
+			children = (
+				6D45A25AADFBB44512AB7E80 /* PrivacyBlurOverlay.swift */,
+				8FF05C690DF292EB5E18F8B4 /* MasterPinSetupView.swift */,
+				067850E4A88CBE0774DF146B /* AppLockView.swift */,
+			);
+			path = "Lock";
+			sourceTree = "<group>";
+		};
+		4914D5EE4E4A8E6CC768A6E5 /* Mail */ = {
+			isa = PBXGroup;
+			children = (
+				8B9C48550F71D5429E00E57D /* MailComposeView.swift */,
+				70DBADA3B99C57D1A1D9949F /* MailBindingSetupSheet.swift */,
+				2377ABF2172DEA38D5C92A10 /* ICloudMailGuideDiagramView.swift */,
+			);
+			path = "Mail";
+			sourceTree = "<group>";
+		};
+		F97454C5666DA40BF918CEE5 /* Guide */ = {
+			isa = PBXGroup;
+			children = (
+				F2515F3FFA77776D3CBD29C1 /* UserGuideView.swift */,
+				28A6EF573E76B1906589D7B5 /* LocalSecurityProofView.swift */,
+				05FBF7E224635D364A9F1C86 /* PrivacyPolicyView.swift */,
+			);
+			path = "Guide";
+			sourceTree = "<group>";
+		};
+		2D9D94449126C02E34031893 /* Accounts */ = {
+			isa = PBXGroup;
+			children = (
+				F35A03E9442E27015FC3B041 /* AccountEditorSheet.swift */,
+				85D5E8A0A4531C6C92FE4EBD /* AccountVaultSectionView.swift */,
+			);
+			path = "Accounts";
+			sourceTree = "<group>";
+		};
+		A9798E5C499A68F6F4D4BD18 /* Rotation */ = {
+			isa = PBXGroup;
+			children = (
+				50A0904E36812895F7A480B0 /* PasscodeRotationSheet.swift */,
+			);
+			path = "Rotation";
+			sourceTree = "<group>";
+		};
+		178E67F2946C9FADAE040C2C /* Devices */ = {
+			isa = PBXGroup;
+			children = (
+				059702A7E831425D717738A2 /* DeviceEditorSheet.swift */,
+				648DF909D37C119D55AF4E95 /* DeviceDetailView.swift */,
+				F3BA124E4CF301E9E3D828B5 /* DeviceListView.swift */,
+			);
+			path = "Devices";
+			sourceTree = "<group>";
+		};
+		0D7626413CCF860C82715CA5 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				2E1B3DCAADA1EB13CAB3AB54 /* SettingsView.swift */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0DE8ED39F3D8B282909FF750 /* Lock */,
+				4914D5EE4E4A8E6CC768A6E5 /* Mail */,
+				F97454C5666DA40BF918CEE5 /* Guide */,
+				2D9D94449126C02E34031893 /* Accounts */,
+				A9798E5C499A68F6F4D4BD18 /* Rotation */,
+				178E67F2946C9FADAE040C2C /* Devices */,
+				0D7626413CCF860C82715CA5 /* Settings */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				11E53524972F021A715E9C56 /* LockPassManagerApp.swift */,
+				0344FC578BEDC7BBA8404489 /* RootView.swift */,
+				85135AA8740C9C8CE080614D /* MainTabView.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9DB95ED520021369E5687D6A /* PasscodePolicy.swift */,
+				B981398A09493360722A7B2C /* ManagedDevice.swift */,
+				82B36C45E893D3A7278C5B1F /* AppPreferences.swift */,
+				DE01D2DE33212598F04F4ECB /* AccountRecord.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		609874F33224C0C09F1FEE42 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6B1F51B249A1D98B0DE2FD25 /* KeychainStore.swift */,
+				2E2924E0BEE7C3C8DF3A11B3 /* L10n.swift */,
+				3CE4521C14A397FE6F571DB7 /* LocalVaultStorage.swift */,
+				082270187F958850F5786EAC /* PasscodeGenerator.swift */,
+				9C8485D67C636495FC7C768A /* MailBackupFormatter.swift */,
+				8A66AC2ADF0B723503059DE7 /* AppLockManager.swift */,
+				54E742331A8F75B969DF08E6 /* ClipboardService.swift */,
+				886C6A421365FC1B6E6C9BAC /* ReminderService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		8C82CBDAB62AC804C92AACD0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				84E5550AD62D69C99F72F4E7 /* VaultViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		887A6F90336FF23D95C3914B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4E90E4DA697758F927DBA1D0 /* Assets.xcassets */,
+				B3A2D02BE63A2D56895101A8 /* Info.plist */,
+				F4BB422997C67327AD6A6C94 /* PrivacyInfo.xcprivacy */,
+				B0C8CF8B6019FBD51933391B /* Localizable.strings */,
+				1216E6163585EF0FCDC2FB46 /* InfoPlist.strings */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		B56E3D8A814E315FE8CACBEF /* LockPassManager */ = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				609874F33224C0C09F1FEE42 /* Services */,
+				8C82CBDAB62AC804C92AACD0 /* ViewModels */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				887A6F90336FF23D95C3914B /* Resources */,
+			);
+			path = "LockPassManager";
+			sourceTree = "<group>";
+		};
+		CAC63009F9D58D8D5EDDFB4E /* LockPassManagerTests */ = {
+			isa = PBXGroup;
+			children = (
+				43C671101CB8213F2573756A /* PasscodeGeneratorTests.swift */,
+				6AB40587C82009AF253B87DE /* VaultRotationTests.swift */,
+				94D985DAF211307931A1A032 /* AppLockManagerTests.swift */,
+				55E666922D7223E1A7B73655 /* MailBackupFormatterTests.swift */,
+				9263534C4F603059D331CCF8 /* AccountSplitVaultTests.swift */,
+				35B5732F2F4D6C111C7E8385 /* LocalizationTests.swift */,
+			);
+			path = "LockPassManagerTests";
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B73495B87598CA1471EF1D8D /* LockPassManager.app */,
+				7B1CE4B0DEC5E723EEB80723 /* LockPassManagerTests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+		C0BBDBA55F537E5732C99053 = {
+			isa = PBXGroup;
+			children = (
+				B56E3D8A814E315FE8CACBEF /* LockPassManager */,
+				CAC63009F9D58D8D5EDDFB4E /* LockPassManagerTests */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A67DFB43325A93ADF3F25290 /* LockPassManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "LockPassManager" */;
+			buildPhases = (
+				4821909E9BF9E73E471FEA84 /* Sources */,
+				6EFAB1ECC0D092E20FE51FCD /* Frameworks */,
+				F667297ED3AB90EAC07798D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LockPassManager;
+			productName = LockPassManager;
+			productReference = B73495B87598CA1471EF1D8D /* LockPassManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B0B94BD5F2FE924129E3C517 /* LockPassManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "LockPassManagerTests" */;
+			buildPhases = (
+				BDA9E329ACCE0E746140CA84 /* Sources */,
+				54AB89D79F92BD2966E41BD8 /* Frameworks */,
+				25B7C02526925672442B0E39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE5EB07F8419F29F5E649C20 /* PBXTargetDependency */,
+			);
+			name = LockPassManagerTests;
+			productName = LockPassManagerTests;
+			productReference = 7B1CE4B0DEC5E723EEB80723 /* LockPassManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CB71B272C04FD22A54C3DFA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A67DFB43325A93ADF3F25290 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					B0B94BD5F2FE924129E3C517 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A67DFB43325A93ADF3F25290;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "LockPassManager" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"en",
+				"zh-Hans",
+				"fr",
+				"ko",
+				"ja",
+				Base,
+			);
+			mainGroup = C0BBDBA55F537E5732C99053;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A67DFB43325A93ADF3F25290 /* LockPassManager */,
+				B0B94BD5F2FE924129E3C517 /* LockPassManagerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F667297ED3AB90EAC07798D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73A672A337BA7E90234F0116 /* Assets.xcassets in Resources */,
+				6FEBBCBD48D389372D24ED43 /* PrivacyInfo.xcprivacy in Resources */,
+				CEE7DD3A8E959C649F2D1658 /* Localizable.strings in Resources */,
+				E1C73C6D6CACED1444E024AA /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25B7C02526925672442B0E39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4821909E9BF9E73E471FEA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBBE09F30A29F829E017B77D /* LockPassManagerApp.swift in Sources */,
+				9D1768D67E1B8BE6005AEB9B /* RootView.swift in Sources */,
+				EEBE7D8E2126E94E797B3A18 /* MainTabView.swift in Sources */,
+				813A517FA7EB15AF8109A5A6 /* PasscodePolicy.swift in Sources */,
+				BCDA3BA173499C152F0D4075 /* ManagedDevice.swift in Sources */,
+				B3368C7F7AE13B4B28CE7B42 /* AppPreferences.swift in Sources */,
+				11212DAC9C18D39B2E8EF6FD /* AccountRecord.swift in Sources */,
+				AE385EBC93720E935EBC8D5A /* KeychainStore.swift in Sources */,
+				A7E85CE7C8546A57DE9317CC /* L10n.swift in Sources */,
+				5AD55323E3D10BB067B316A5 /* LocalVaultStorage.swift in Sources */,
+				4A18CFA7F5C5A0837DD50764 /* PasscodeGenerator.swift in Sources */,
+				93D1877B374133BC14AF11A1 /* MailBackupFormatter.swift in Sources */,
+				6A6204C41AE3877C9275A955 /* AppLockManager.swift in Sources */,
+				08E4F42B1F5C8E4B6A2296E3 /* ClipboardService.swift in Sources */,
+				C835445E6865EADE012BEC66 /* ReminderService.swift in Sources */,
+				29C13CA03C48F4C5AA6D054E /* VaultViewModel.swift in Sources */,
+				79906F0CC78B32EE373F7021 /* PrivacyBlurOverlay.swift in Sources */,
+				E555823A1BE60F2A6AF8D232 /* MasterPinSetupView.swift in Sources */,
+				E2C1B150E8293B0C225D1051 /* AppLockView.swift in Sources */,
+				184D8516491BC315710691AE /* MailComposeView.swift in Sources */,
+				019DC9DF07100C2B7691BDC3 /* MailBindingSetupSheet.swift in Sources */,
+				B4880E7228FAA355257470F1 /* ICloudMailGuideDiagramView.swift in Sources */,
+				05E6C7C837F2A839D43DB756 /* UserGuideView.swift in Sources */,
+				89A18AC81FE31C08E75F602B /* LocalSecurityProofView.swift in Sources */,
+				EA52769C3EF701B157707914 /* PrivacyPolicyView.swift in Sources */,
+				768FDA01848220812AC7A073 /* AccountEditorSheet.swift in Sources */,
+				2A57AD51E9BC655F7C67631A /* AccountVaultSectionView.swift in Sources */,
+				8BB3FC1CF1A7AB638D363712 /* PasscodeRotationSheet.swift in Sources */,
+				ED896FF3B19C7B03EC389CBF /* DeviceEditorSheet.swift in Sources */,
+				AEC7E79273D0B6C472ED853A /* DeviceDetailView.swift in Sources */,
+				89AC8D05779DF50958AAB17C /* DeviceListView.swift in Sources */,
+				A1CC7E6ADB5DDBA1C57E80B9 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDA9E329ACCE0E746140CA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B39A421688198DD7C08F2AAA /* PasscodeGeneratorTests.swift in Sources */,
+				D65FD3E54585E178D06D9DF7 /* VaultRotationTests.swift in Sources */,
+				D09E324D4807AEE52A544878 /* AppLockManagerTests.swift in Sources */,
+				E3AA70BA8125796845FF7106 /* MailBackupFormatterTests.swift in Sources */,
+				461476D198815E2387919B03 /* AccountSplitVaultTests.swift in Sources */,
+				1C3C5BA53F86452FF9C8DC3B /* LocalizationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BE5EB07F8419F29F5E649C20 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A67DFB43325A93ADF3F25290 /* LockPassManager */;
+			targetProxy = 47BD8EEF470CA521194C3011 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		B0C8CF8B6019FBD51933391B /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4451A0006278AF211E1B0969 /* en */,
+				33618C0625052B08CE61F143 /* zh-Hans */,
+				4E6AB2A15246F73E33E47CFB /* fr */,
+				02B3719EFC04ED7E6294C2F1 /* ko */,
+				8D3BBA6B69B607591AF558AC /* ja */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		1216E6163585EF0FCDC2FB46 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2C422505AA81ECA023A6A11D /* en */,
+				FF6982A81DC5C49314C48698 /* zh-Hans */,
+				73EA9CF286DF135201C8A4ED /* fr */,
+				35C94066010C4A6F57FF4026 /* ko */,
+				D7235339AA8F8926299C5EB5 /* ja */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		969595A508627F35A110362C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		4C95F91A6D5CD87BB5DB8FDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0DD1C3E4BFC124D878FE440 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				DEVELOPMENT_TEAM = Q3A23YNY5F;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LockPassManager/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wz.LockPassManager;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		699FCDBED06EC64C8A6B513F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				DEVELOPMENT_TEAM = Q3A23YNY5F;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LockPassManager/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wz.LockPassManager;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B1F05F06510EE3683971BC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.LockPassManagerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LockPassManager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LockPassManager";
+			};
+			name = Debug;
+		};
+		D7748B0D11C986601399B73D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.LockPassManagerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LockPassManager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LockPassManager";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "LockPassManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				969595A508627F35A110362C /* Debug */,
+				4C95F91A6D5CD87BB5DB8FDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "LockPassManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0DD1C3E4BFC124D878FE440 /* Debug */,
+				699FCDBED06EC64C8A6B513F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "LockPassManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1F05F06510EE3683971BC0B /* Debug */,
+				D7748B0D11C986601399B73D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9CB71B272C04FD22A54C3DFA /* Project object */;
+}
